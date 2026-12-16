@@ -7,15 +7,6 @@
 
 ---
 
-## Shared Projects
-
-Built with [@shreyask-7](https://github.com/shreyask-7)
-
-* **[Autonomous Debugging Agent](https://github.com/shreyask-7/Autonomous-Debugging-Agent)** investigates GitHub issues, runs tests in Docker, and proposes patches for review.
-* **[TalentStream-AI](https://github.com/shreyask-7/TalentStream-AI)** helps recruiters evaluate resumes and generates badges for job listings.
-
----
-
 ## Tech Stack
 
 ### Frontend
